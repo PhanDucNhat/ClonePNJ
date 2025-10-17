@@ -1,0 +1,161 @@
+{
+    "menuleft":[
+        {
+            "id": 1,
+            "img": "https://cdn.pnj.io/images/2025/03/cauchuyenpnj-icon.svg",
+            "menuName": "Câu chuyện PNJ",
+            "link": "#"
+        },
+        {
+            "id": 2,
+            "img": "https://cdn.pnj.io/images/image-update/layout/icon-relationship-new.svg",
+            "menuName": "Quan hệ cổ đông (IR)",
+            "link": "#"
+        },
+        {
+            "id": 3,
+            "img": "https://cdn.pnj.io/images/image-update/layout/icon-stores-new.svg",
+            "menuName": "Cửa hàng",
+            "link": "#"
+        },
+        {
+            "id": 4,
+            "img": "https://cdn.pnj.io/images/2024/12/hiring-icon.svg",
+            "menuName": "Tuyển dụng",
+            "link": "#"
+        }
+    ],
+
+    "menuright": [
+        {
+            "id": 1,
+            "img": "https://cdn.pnj.io/images/image-update/layout/icon-hotline-new.svg",
+            "menuName": "1800 54 54 57",
+            "link": "#"
+        },
+        {
+            "id": 2,
+            "img": "https://cdn.pnj.io/images/2023/user-regular.svg",
+            "menuName": "Tài khoản của tôi",
+            "link": "#"
+        },
+        {
+            "id": 3,
+            "img": "https://cdn.pnj.io/images/image-update/layout/icon-cart-new.svg",
+            "menuName": "Giỏ hàng",
+            "link": "#"
+        }
+    ],
+
+
+  "slides": [
+    {
+      "id": 1,
+      "url": "https://cdn.pnj.io/images/promo/271/sbd-t10-25-1972x640_-cta.jpg"
+    },
+    {
+      "id": 2,
+      "url": "https://cdn.pnj.io/images/promo/270/pnvn-2010-25-1972X640-CTA.png"
+    },
+    {
+      "id": 3,
+      "url": "https://cdn.pnj.io/images/promo/271/tabsale-t10-25-1972x640CTA.jpg"
+    }
+  ],
+
+  "services": [
+    {
+      "id": 1,
+      "img": "https://cdn.pnj.io/images/2023/relayout-pdp/shipping-icon.svg?1724816317359",
+      "title": "MIỄN PHÍ",
+      "subtitle": "Giao hàng 3H"
+    },
+    {
+      "id": 2,
+      "img": "https://cdn.pnj.io/images/2023/relayout-pdp/shopping%20247-icon.svg?1724816239732",
+      "title": "PHỤC VỤ 24/7",
+      "subtitle": ""
+    },
+    {
+      "id": 3,
+      "img": "https://cdn.pnj.io/images/2023/relayout-pdp/thudoi-icon.svg?1724816287975",
+      "title": "THU ĐỔI 48H",
+      "subtitle": ""
+    }
+  ],
+
+  "category": [
+    {
+        "id": 1,
+        "img": "https://cdn.pnj.io/images/promo/223/kim_cuong.png",
+        "categoryName": "Nhẫn kim cương",
+        "link": "#"
+    },
+    {
+        "id": 2,
+        "img": "https://cdn.pnj.io/images/promo/223/nhan_cuoi.png",
+        "categoryName": "Nhẫn cưới",
+        "link": "#"
+    },
+    {
+        "id": 3,
+        "img": "https://cdn.pnj.io/images/promo/223/nhan_cau_hon.png",
+        "categoryName": "Nhẫn cầu hôn",
+        "link": "#"
+    },
+    {
+        "id": 4,
+        "img": "https://cdn.pnj.io/images/promo/223/bong_tai_ecz.png",
+        "categoryName": "Bông tai ECZ",
+        "link": "#"
+    },
+    {
+        "id": 5,
+        "img": "https://cdn.pnj.io/images/promo/223/day_chuyen_vang.png",
+        "categoryName": "Dây chuyển vàng",
+        "link": "#"
+    },
+    {
+        "id": 6,
+        "img": "https://cdn.pnj.io/images/promo/223/dong_ho_kim_cuong.png",
+        "categoryName": "Đồng hồ kim cương",
+        "link": "#"
+    },
+    {
+        "id": 7,
+        "img": "https://cdn.pnj.io/images/promo/269/Banner_homepage__256x256.png",
+        "categoryName": "Trang sức mới",
+        "link": "#"
+    },
+    {
+        "id": 8,
+        "img": "https://cdn.pnj.io/images/promo/249/494359035_701314925707359_6381650686439066502_n.png",
+        "categoryName": "Trang sức cưới",
+        "link": "#"
+    },
+    {
+        "id": 9,
+        "img": "https://cdn.pnj.io/images/promo/223/trang_suc_nam.jpg",
+        "categoryName": "Trang sức nam",
+        "link": "#"
+    },
+    {
+        "id": 10,
+        "img": "https://cdn.pnj.io/images/promo/223/trang_suc_may_man.jpg",
+        "categoryName": "Trang sức may mắn",
+        "link": "#"
+    },
+    {
+        "id": 11,
+        "img": "https://cdn.pnj.io/images/promo/223/trang_suc_vang.jpg",
+        "categoryName": "Trang sức vàng",
+        "link": "#"
+    },
+    {
+        "id": 12,
+        "img": "https://cdn.pnj.io/images/promo/223/trang_suc_bac.jpg",
+        "categoryName": "Trang sức bạc",
+        "link": "#"
+    }
+  ]
+}
