@@ -4,7 +4,7 @@
             "id": 1,
             "img": "https://cdn.pnj.io/images/2025/03/cauchuyenpnj-icon.svg",
             "menuName": "Câu chuyện PNJ",
-            "link": "#"
+            "link": "/about"
         },
         {
             "id": 2,
@@ -16,7 +16,7 @@
             "id": 3,
             "img": "https://cdn.pnj.io/images/image-update/layout/icon-stores-new.svg",
             "menuName": "Cửa hàng",
-            "link": "#"
+            "link": "/store"
         },
         {
             "id": 4,
@@ -37,13 +37,13 @@
             "id": 2,
             "img": "https://cdn.pnj.io/images/2023/user-regular.svg",
             "menuName": "Tài khoản của tôi",
-            "link": "#"
+            "link": "/login/login"
         },
         {
             "id": 3,
             "img": "https://cdn.pnj.io/images/image-update/layout/icon-cart-new.svg",
             "menuName": "Giỏ hàng",
-            "link": "#"
+            "link": "/cart/cart"
         }
     ],
 
@@ -68,19 +68,25 @@
       "id": 1,
       "img": "https://cdn.pnj.io/images/2023/relayout-pdp/shipping-icon.svg?1724816317359",
       "title": "MIỄN PHÍ",
-      "subtitle": "Giao hàng 3H"
+      "subtitle": "Giao hàng 3H",
+      "dropdown": "Miễn phí giao hàng trong 3h đối với những sản phẩm có gắn biểu tượng PNJFast",
+      "description": "Nếu giao trễ, tặng ngay voucher 100k cho lần mua hàng tiếp theo"
     },
     {
       "id": 2,
       "img": "https://cdn.pnj.io/images/2023/relayout-pdp/shopping%20247-icon.svg?1724816239732",
       "title": "PHỤC VỤ 24/7",
-      "subtitle": ""
+      "subtitle": "",
+      "dropdown": "",
+      "description": "Khách hàng có thể xem, đặt hàng và thanh toán 24/7 tại website PNJ"
     },
     {
       "id": 3,
       "img": "https://cdn.pnj.io/images/2023/relayout-pdp/thudoi-icon.svg?1724816287975",
       "title": "THU ĐỔI 48H",
-      "subtitle": ""
+      "subtitle": "",
+      "dropdown": "Áp dụng đổi 48h cho trang sức vàng và trang sức bạc (chỉ đổi size)",
+      "description": "Tính từ lúc cửa hàng nhận hóa đơn hoặc khi khách hàng nhận được sản phẩm"
     }
   ],
 
@@ -156,6 +162,89 @@
         "img": "https://cdn.pnj.io/images/promo/223/trang_suc_bac.jpg",
         "categoryName": "Trang sức bạc",
         "link": "#"
+    }
+  ],
+  "store":[
+    {
+        "id": 1,
+        "name": "Cửa Hàng PNJ BigC Đà Nẵng",
+        "location": "Tầng 1 BigC Vĩnh Trung, 255-257 Hùng Vương, Thạc Gián, Thanh Khê, Đà Nẵng",
+        "item": "Mặt hàng: Trang sức bạc, Trang sức Vàng",
+        "phone": 18005457,
+        "work": "Hoạt động: Mở cửa: 09h00; Đóng cửa: 21h30",
+        "map": "https://maps.app.goo.gl/RGn3khSPpzK7YYZ87"
+    },
+    {
+        "id": 2,
+        "name": "Cửa Hàng PNJ 76 Nơ Trang Long",
+        "location": "76 Nơ Trang Long, P. 14, Quận BìnhThạnh, TP. Hồ Chí Minh",
+        "item": "Mặt hàng: Trang sức bạc",
+        "phone": 18005457,
+        "work": "Hoạt động: Mở cửa: 09h00; Đóng cửa: 21h30",
+        "map": "https://maps.app.goo.gl/RGn3khSPpzK7YYZ87"
+    },
+    {
+        "id": 3,
+        "name": "Cửa Hàng PNJ BigC An Lạc",
+        "location": "Shop 6,7,8 Tầng trệt, BigC An Lạc, 1231 Quốc Lộ 1A, Khu Phố 5, P. Bình Trị Đông B, Q. Bình Tân, TP. Hồ Chí Minh",
+        "item": "Mặt hàng: Trang sức bạc, Trang sức Vàng",
+        "phone": 18005457,
+        "work": "Hoạt động: Mở cửa: 09h00; Đóng cửa: 21h30",
+        "map": "https://maps.app.goo.gl/RGn3khSPpzK7YYZ87"
+    },
+    {
+        "id": 4,
+        "name": "Cửa Hàng PNJ 338 Phan Đình Phùng",
+        "location": "338 Phan Đình Phùng, P. 1, Q. Phú Nhuận, TP. Hồ Chí Minh",
+        "item": "Mặt hàng: Trang sức bạc",
+        "phone": 18005457,
+        "work": "Hoạt động: Mở cửa: 09h00; Đóng cửa: 21h30",
+        "map": "https://maps.app.goo.gl/RGn3khSPpzK7YYZ87"
+    },
+    {
+        "id": 5,
+        "name": "Cửa Hàng PNJ AEON Bình Tân",
+        "location": "Lô G28, Tầng trệt TTTM Aeon Bình Tân – 532A Kinh Dương Vương, P. Bình Trị Đông B, Q. Bình Tân, TP. Hồ Chí Minh",
+        "item": "Mặt hàng: Trang sức bạc, Trang sức Vàng",
+        "phone": 18005457,
+        "work": "Hoạt động: Mở cửa: 09h00; Đóng cửa: 21h30",
+        "map": "https://maps.app.goo.gl/RGn3khSPpzK7YYZ87"
+    },
+    {
+        "id": 6,
+        "name": "Cửa Hàng PNJ Co.op Xtra Sư Vạn Hạnh",
+        "location": "M-11, Vạn Hạnh Mall 11 Sư Vạn Hạnh, Phường 12, Quận 10, Thành phố Hồ Chí Minh",
+        "item": "Mặt hàng: Trang sức bạc, Trang sức Vàng",
+        "phone": 18005457,
+        "work": "Hoạt động: Mở cửa: 09h00; Đóng cửa: 21h30",
+        "map": "https://maps.app.goo.gl/RGn3khSPpzK7YYZ87"
+    },
+    {
+        "id": 7,
+        "name": "Cửa Hàng PNJ 459 Trường Chinh",
+        "location": "459 Trường Chinh, P. 14, Quận Tân Bình, TP. Hồ Chí Minh",
+        "item": "Mặt hàng: Trang sức bạc, Trang sức Vàng",
+        "phone": 18005457,
+        "work": "Hoạt động: Mở cửa: 09h00; Đóng cửa: 21h30",
+        "map": "https://maps.app.goo.gl/RGn3khSPpzK7YYZ87"
+    },
+    {
+        "id": 8,
+        "name": "Cửa Hàng PNJ AEON Tân Phú",
+        "location": "G026, Tầng Trệt, TTTM AEON số 30 Bờ Bao Tân Thăng, P. Sơn Kỳ, Quận Tân Phú, TP. Hồ Chí Minh",
+        "item": "Mặt hàng: Trang sức bạc, Trang sức Vàng",
+        "phone": 18005457,
+        "work": "Hoạt động: Mở cửa: 09h00; Đóng cửa: 21h30",
+        "map": "https://maps.app.goo.gl/RGn3khSPpzK7YYZ87"
+    },
+    {
+        "id": 9,
+        "name": "Cửa Hàng PNJ Co.opmart Củ Chi",
+        "location": "357 Quốc lộ 22, Xã Tân Thông Hội, H. Củ Chi, TP. Hồ Chí Minh",
+        "item": "Mặt hàng: Trang sức bạc, Trang sức Vàng",
+        "phone": 18005457,
+        "work": "Hoạt động: Mở cửa: 09h00; Đóng cửa: 21h30",
+        "map": "https://maps.app.goo.gl/RGn3khSPpzK7YYZ87"
     }
   ]
 }

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 
 interface MenuItem {
   id: number;
@@ -35,24 +36,28 @@ const Navbar: React.FC = () => {
         <ul className="flex gap-3 items-center">
           {menuLeft.map((item) => (
             <li key={item.id} className="hover:opacity-90">
-              <a className="flex items-center" href={item.link}>
+              <Link className="flex items-center" to={item.link}>
                 <img
                   className="w-5 h-auto"
                   src={item.img}
                   alt={item.menuName}
                 />
                 <p className="pl-1">{item.menuName}</p>
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
+
         <div>
-          <img
-            className="w-[130px] h-[38.7px] cursor-pointer ml-[-50px]"
-            src={logo}
-            alt=""
-          />
+          <Link to="/">
+            <img
+              className="w-[130px] h-[38.7px] cursor-pointer ml-[-50px]"
+              src={logo}
+              alt="logo"
+            />
+          </Link>
         </div>
+
         <ul className="flex gap-3 items-center">
           {menuRight.map((item) => (
             <li
@@ -61,7 +66,7 @@ const Navbar: React.FC = () => {
                 item.menuName === "Giỏ hàng" ? "" : ""
               }`}
             >
-              <a className="flex items-center" href={item.link}>
+              <Link className="flex items-center" to={item.link}>
                 <img
                   className={`${
                     item.menuName === "Tài khoản của tôi"
@@ -86,7 +91,7 @@ const Navbar: React.FC = () => {
                     0
                   </span>
                 )}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
